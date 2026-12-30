@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ainfinitytechnologies.github.io/sitemap.xml
